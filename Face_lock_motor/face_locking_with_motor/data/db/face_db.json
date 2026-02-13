@@ -1,0 +1,15 @@
+{
+  "updated_at": "2026-02-06 10:40:46",
+  "embedding_dim": 512,
+  "names": [
+    "Bonny",
+    "Narasha",
+    "Oreste",
+    "Wigo",
+    "wigo"
+  ],
+  "samples_existing_used": 36,
+  "samples_new_used": 45,
+  "samples_total_used": 81,
+  "note": "Embeddings are L2-normalized vectors. Matching uses cosine similarity."
+}

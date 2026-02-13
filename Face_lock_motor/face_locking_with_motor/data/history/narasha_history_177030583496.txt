@@ -1,0 +1,2 @@
+2026-02-05 17:37:14 LOCKED Face locked
+2026-02-05 17:37:17 UNLOCKED Face lost
